@@ -99,6 +99,18 @@ The project compares two approaches:
 
 ---
 
+## Results (Phi-2, 150 questions per dataset)
+| Method | Overall accuracy |
+|---|---|
+| Baseline | 92.9% |
+| Critique and revision | 84.4% |
+| LoRA fine-tuned | 91.6% |
+
+Limitations: Phi-2 judges its own answers, so scores may be inflated.
+LoRA training examples came from the evaluation questions.
+
+---
+
 ## 📁 Project Structure
 
 ```id="struct_real"
